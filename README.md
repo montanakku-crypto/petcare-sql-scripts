@@ -22,14 +22,4 @@ psql -U seu_usuario -d petcare_db -f 03_selects.sql
 psql -U seu_usuario -d petcare_db -f 04_updates_deletes.sql
 ```
 
-## Observações
-- Os scripts foram escritos para PostgreSQL. Pequenas adaptações são necessárias para MySQL (ex.: `SERIAL` -> `INT AUTO_INCREMENT`).
-- Os `DELETE` devem ser usados com cautela; o script inclui exemplos e placeholders a ajustar para o seu caso real.
-- Se quiser, eu posso gerar também:
-  - versão para MySQL,
-  - um arquivo `.sql` único com tudo,
-  - instruções para criar um repositório GitHub e comandos `git` para enviar os arquivos.
-
-## Arquivo de referência (modelo usado nos trabalhos):
-`/mnt/data/Modelagem de Banco de Dados - Experiencia Pratica 3 - Documento Modelo.docx`
 
